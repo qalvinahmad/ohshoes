@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon.png" width="96" alt="Ohshoes icon" /></p>
+
 <h1 align="center">Ohshoes</h1>
 <p align="center">Storefront page for running and sports shoes that checks out on Shopee.</p>
 
@@ -32,6 +34,13 @@
 
 TanStack Start, React, TypeScript, Tailwind CSS, GSAP.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source
 
 The code is in a private repository.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
